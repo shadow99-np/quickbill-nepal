@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'NPR Receipt Maker'
   ],
   other: {
-    'google-adsense-account': 'ca-pub-4195575830261385',
+    'google-adsense-account': 'ca-pub-6934112615829132',
   },
 };
 
@@ -36,10 +36,10 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased overflow-x-hidden">
       <head>
-        <meta name="google-adsense-account" content="ca-pub-4195575830261385" />
+        <meta name="google-adsense-account" content="ca-pub-6934112615829132" />
         <script
           async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4195575830261385"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6934112615829132"
           crossOrigin="anonymous"
         />
       </head>
